@@ -1,0 +1,554 @@
+{
+  "frontend": [
+    {
+      "id": 1,
+      "question": "What is the Virtual DOM in React and why is it important?",
+      "keywords": ["virtual dom", "in-memory", "diffing", "reconciliation", "performance", "real dom", "lightweight"],
+      "topic": "React Core"
+    },
+    {
+      "id": 2,
+      "question": "Explain the difference between state and props in React.",
+      "keywords": ["state", "props", "mutable", "immutable", "parent", "child", "component", "data flow"],
+      "topic": "React Basics"
+    },
+    {
+      "id": 3,
+      "question": "What are React Hooks? Name a few commonly used hooks.",
+      "keywords": ["hooks", "useState", "useEffect", "useContext", "useRef", "functional components", "lifecycle"],
+      "topic": "React Hooks"
+    },
+    {
+      "id": 4,
+      "question": "What is the purpose of useEffect in React?",
+      "keywords": ["side effects", "lifecycle", "mounting", "cleanup", "dependency array", "api calls", "subscriptions"],
+      "topic": "React Hooks"
+    },
+    {
+      "id": 5,
+      "question": "Explain CSS Flexbox and when you would use it.",
+      "keywords": ["flexbox", "one-dimensional", "justify-content", "align-items", "flex-direction", "responsive", "layout"],
+      "topic": "CSS"
+    },
+    {
+      "id": 6,
+      "question": "What is the difference between CSS Grid and Flexbox?",
+      "keywords": ["grid", "two-dimensional", "flexbox", "one-dimensional", "rows", "columns", "layout", "complex"],
+      "topic": "CSS"
+    },
+    {
+      "id": 7,
+      "question": "What is event delegation in JavaScript?",
+      "keywords": ["event delegation", "bubbling", "parent", "child", "performance", "single handler", "dom"],
+      "topic": "JavaScript"
+    },
+    {
+      "id": 8,
+      "question": "Explain closures in JavaScript with an example.",
+      "keywords": ["closure", "inner function", "outer function", "scope", "lexical", "variable", "access", "returned"],
+      "topic": "JavaScript"
+    },
+    {
+      "id": 9,
+      "question": "What is the difference between let, const, and var?",
+      "keywords": ["let", "const", "var", "block scope", "function scope", "hoisting", "reassignment", "temporal dead zone"],
+      "topic": "JavaScript"
+    },
+    {
+      "id": 10,
+      "question": "What are promises in JavaScript? How do they work?",
+      "keywords": ["promise", "resolve", "reject", "then", "catch", "async", "pending", "fulfilled", "callback"],
+      "topic": "JavaScript"
+    },
+    {
+      "id": 11,
+      "question": "What is responsive web design and how do you implement it?",
+      "keywords": ["responsive", "media queries", "viewport", "mobile-first", "breakpoints", "fluid", "flexible"],
+      "topic": "Web Design"
+    },
+    {
+      "id": 12,
+      "question": "Explain the concept of component lifecycle in React.",
+      "keywords": ["lifecycle", "mounting", "updating", "unmounting", "useEffect", "render", "state change"],
+      "topic": "React Core"
+    },
+    {
+      "id": 13,
+      "question": "What is JSX and why is it used in React?",
+      "keywords": ["jsx", "javascript xml", "syntax extension", "transpile", "babel", "html-like", "createElement", "components"],
+      "topic": "React Basics"
+    },
+    {
+      "id": 14,
+      "question": "What is the Context API in React? When would you use it?",
+      "keywords": ["context", "provider", "consumer", "useContext", "prop drilling", "global state", "theme", "shared data"],
+      "topic": "React Advanced"
+    },
+    {
+      "id": 15,
+      "question": "Explain the difference between == and === in JavaScript.",
+      "keywords": ["equality", "strict", "loose", "type coercion", "comparison", "triple equals", "double equals", "type"],
+      "topic": "JavaScript"
+    }
+  ],
+  "backend": [
+    {
+      "id": 1,
+      "question": "What is REST API and what are its principles?",
+      "keywords": ["rest", "stateless", "http methods", "get", "post", "put", "delete", "resource", "endpoint", "uniform interface"],
+      "topic": "API Design"
+    },
+    {
+      "id": 2,
+      "question": "Explain the difference between SQL and NoSQL databases.",
+      "keywords": ["sql", "nosql", "relational", "non-relational", "schema", "flexible", "tables", "documents", "scalability"],
+      "topic": "Databases"
+    },
+    {
+      "id": 3,
+      "question": "What is middleware in Express.js?",
+      "keywords": ["middleware", "request", "response", "next", "pipeline", "authentication", "logging", "error handling"],
+      "topic": "Node.js"
+    },
+    {
+      "id": 4,
+      "question": "What is authentication vs authorization?",
+      "keywords": ["authentication", "authorization", "identity", "permissions", "login", "access control", "token", "jwt"],
+      "topic": "Security"
+    },
+    {
+      "id": 5,
+      "question": "Explain what an ORM is and give an example.",
+      "keywords": ["orm", "object relational mapping", "database", "model", "query", "sequelize", "mongoose", "prisma", "abstraction"],
+      "topic": "Databases"
+    },
+    {
+      "id": 6,
+      "question": "What are HTTP status codes? Name some common ones.",
+      "keywords": ["status code", "200", "201", "400", "401", "403", "404", "500", "success", "error", "client", "server"],
+      "topic": "HTTP"
+    },
+    {
+      "id": 7,
+      "question": "What is the purpose of environment variables in backend development?",
+      "keywords": ["environment variables", "configuration", "secrets", "env", "dotenv", "security", "deployment", "sensitive"],
+      "topic": "DevOps"
+    },
+    {
+      "id": 8,
+      "question": "Explain the concept of database indexing.",
+      "keywords": ["index", "performance", "query", "search", "b-tree", "primary key", "speed", "optimization"],
+      "topic": "Databases"
+    },
+    {
+      "id": 9,
+      "question": "What is CORS and why is it important?",
+      "keywords": ["cors", "cross-origin", "security", "browser", "headers", "access-control", "policy", "same-origin"],
+      "topic": "Security"
+    },
+    {
+      "id": 10,
+      "question": "Explain the MVC architecture pattern.",
+      "keywords": ["model", "view", "controller", "separation", "concerns", "architecture", "pattern", "data", "logic"],
+      "topic": "Architecture"
+    },
+    {
+      "id": 11,
+      "question": "What is caching and how does it improve performance?",
+      "keywords": ["cache", "performance", "redis", "memory", "speed", "expiration", "key-value", "response time"],
+      "topic": "Performance"
+    },
+    {
+      "id": 12,
+      "question": "What are WebSockets and when would you use them?",
+      "keywords": ["websocket", "real-time", "bidirectional", "persistent", "connection", "chat", "live", "socket"],
+      "topic": "Real-time"
+    },
+    {
+      "id": 13,
+      "question": "Explain the difference between synchronous and asynchronous programming.",
+      "keywords": ["synchronous", "asynchronous", "blocking", "non-blocking", "callback", "promise", "async await", "event loop"],
+      "topic": "Programming Concepts"
+    },
+    {
+      "id": 14,
+      "question": "What is rate limiting and why is it necessary?",
+      "keywords": ["rate limit", "throttle", "api", "abuse", "security", "requests", "window", "protection"],
+      "topic": "Security"
+    },
+    {
+      "id": 15,
+      "question": "What are microservices? How do they differ from monolithic architecture?",
+      "keywords": ["microservices", "monolithic", "independent", "scalable", "services", "decoupled", "deploy", "communication"],
+      "topic": "Architecture"
+    }
+  ],
+  "fullstack": [
+    {
+      "id": 1,
+      "question": "How do the frontend and backend communicate in a web application?",
+      "keywords": ["api", "http", "request", "response", "fetch", "axios", "json", "rest", "endpoint"],
+      "topic": "Full-Stack Basics"
+    },
+    {
+      "id": 2,
+      "question": "Explain the concept of server-side rendering (SSR) vs client-side rendering (CSR).",
+      "keywords": ["ssr", "csr", "server", "client", "rendering", "seo", "performance", "next.js", "initial load"],
+      "topic": "Rendering"
+    },
+    {
+      "id": 3,
+      "question": "What is JWT and how is it used for authentication?",
+      "keywords": ["jwt", "json web token", "header", "payload", "signature", "authentication", "stateless", "bearer"],
+      "topic": "Authentication"
+    },
+    {
+      "id": 4,
+      "question": "How would you deploy a full-stack application?",
+      "keywords": ["deploy", "hosting", "vercel", "netlify", "heroku", "docker", "ci/cd", "build", "production", "environment"],
+      "topic": "Deployment"
+    },
+    {
+      "id": 5,
+      "question": "What is state management and why is it important in full-stack apps?",
+      "keywords": ["state", "management", "redux", "context", "global", "local", "sync", "consistency", "data flow"],
+      "topic": "State Management"
+    },
+    {
+      "id": 6,
+      "question": "Explain the concept of a RESTful API design pattern.",
+      "keywords": ["rest", "resource", "endpoint", "crud", "http methods", "stateless", "url", "convention"],
+      "topic": "API Design"
+    },
+    {
+      "id": 7,
+      "question": "What are environment variables and how do you manage them across frontend and backend?",
+      "keywords": ["environment", "variables", "env", "dotenv", "vite", "secrets", "config", "frontend", "backend"],
+      "topic": "Configuration"
+    },
+    {
+      "id": 8,
+      "question": "How do you handle errors across the full stack?",
+      "keywords": ["error handling", "try catch", "middleware", "status codes", "user feedback", "logging", "global", "boundary"],
+      "topic": "Error Handling"
+    },
+    {
+      "id": 9,
+      "question": "What is the difference between a SQL join and a NoSQL embedded document?",
+      "keywords": ["join", "embedded", "relational", "document", "foreign key", "nested", "reference", "query"],
+      "topic": "Databases"
+    },
+    {
+      "id": 10,
+      "question": "Explain the role of package managers like npm or yarn.",
+      "keywords": ["npm", "yarn", "package", "dependency", "install", "scripts", "lock file", "node_modules", "version"],
+      "topic": "Tooling"
+    },
+    {
+      "id": 11,
+      "question": "What is CRUD and how does it map to HTTP methods?",
+      "keywords": ["crud", "create", "read", "update", "delete", "post", "get", "put", "patch", "http"],
+      "topic": "Full-Stack Basics"
+    },
+    {
+      "id": 12,
+      "question": "How do you optimize the performance of a web application?",
+      "keywords": ["performance", "lazy loading", "caching", "minification", "compression", "code splitting", "cdn", "optimize"],
+      "topic": "Performance"
+    },
+    {
+      "id": 13,
+      "question": "What is Docker and how does it help in development?",
+      "keywords": ["docker", "container", "image", "isolation", "environment", "deployment", "consistent", "dockerfile"],
+      "topic": "DevOps"
+    },
+    {
+      "id": 14,
+      "question": "Explain the concept of responsive design in full-stack context.",
+      "keywords": ["responsive", "mobile", "desktop", "media queries", "viewport", "adaptive", "breakpoints", "fluid"],
+      "topic": "UI/UX"
+    },
+    {
+      "id": 15,
+      "question": "What is version control and why is Git important?",
+      "keywords": ["git", "version control", "branch", "commit", "merge", "pull request", "collaboration", "repository", "history"],
+      "topic": "Tooling"
+    }
+  ],
+  "datascience": [
+    {
+      "id": 1,
+      "question": "What is the difference between supervised and unsupervised learning?",
+      "keywords": ["supervised", "unsupervised", "labeled", "unlabeled", "classification", "clustering", "regression", "training"],
+      "topic": "Machine Learning"
+    },
+    {
+      "id": 2,
+      "question": "Explain what overfitting is and how to prevent it.",
+      "keywords": ["overfitting", "generalization", "regularization", "cross-validation", "training", "test", "dropout", "complexity"],
+      "topic": "Machine Learning"
+    },
+    {
+      "id": 3,
+      "question": "What is a confusion matrix?",
+      "keywords": ["confusion matrix", "true positive", "false positive", "true negative", "false negative", "precision", "recall", "accuracy"],
+      "topic": "Evaluation"
+    },
+    {
+      "id": 4,
+      "question": "What is the difference between correlation and causation?",
+      "keywords": ["correlation", "causation", "relationship", "cause", "effect", "statistical", "association", "confounding"],
+      "topic": "Statistics"
+    },
+    {
+      "id": 5,
+      "question": "Explain the bias-variance tradeoff.",
+      "keywords": ["bias", "variance", "tradeoff", "underfitting", "overfitting", "complexity", "error", "generalization"],
+      "topic": "Machine Learning"
+    },
+    {
+      "id": 6,
+      "question": "What is feature engineering and why is it important?",
+      "keywords": ["feature", "engineering", "transformation", "selection", "domain knowledge", "model", "performance", "input"],
+      "topic": "Data Preparation"
+    },
+    {
+      "id": 7,
+      "question": "What are the main types of data visualization?",
+      "keywords": ["visualization", "bar chart", "line chart", "scatter plot", "histogram", "pie chart", "heatmap", "dashboard"],
+      "topic": "Visualization"
+    },
+    {
+      "id": 8,
+      "question": "Explain what a decision tree is.",
+      "keywords": ["decision tree", "nodes", "branches", "leaf", "split", "classification", "regression", "pruning", "criteria"],
+      "topic": "Algorithms"
+    },
+    {
+      "id": 9,
+      "question": "What is cross-validation and why is it used?",
+      "keywords": ["cross-validation", "k-fold", "training", "validation", "evaluation", "generalization", "split", "robust"],
+      "topic": "Evaluation"
+    },
+    {
+      "id": 10,
+      "question": "What is the difference between classification and regression?",
+      "keywords": ["classification", "regression", "categorical", "continuous", "predict", "label", "value", "output"],
+      "topic": "Machine Learning"
+    },
+    {
+      "id": 11,
+      "question": "What is data normalization and when would you use it?",
+      "keywords": ["normalization", "scaling", "min-max", "standardization", "range", "features", "preprocessing", "distribution"],
+      "topic": "Data Preparation"
+    },
+    {
+      "id": 12,
+      "question": "Explain what a neural network is at a high level.",
+      "keywords": ["neural network", "layers", "neurons", "weights", "activation", "input", "output", "hidden", "deep learning"],
+      "topic": "Deep Learning"
+    },
+    {
+      "id": 13,
+      "question": "What is the purpose of exploratory data analysis (EDA)?",
+      "keywords": ["eda", "exploratory", "analysis", "patterns", "distribution", "outliers", "summary", "statistics", "insight"],
+      "topic": "Data Analysis"
+    },
+    {
+      "id": 14,
+      "question": "What is the difference between bagging and boosting?",
+      "keywords": ["bagging", "boosting", "ensemble", "random forest", "gradient", "parallel", "sequential", "aggregation"],
+      "topic": "Algorithms"
+    },
+    {
+      "id": 15,
+      "question": "Explain what a p-value is in hypothesis testing.",
+      "keywords": ["p-value", "hypothesis", "null", "significance", "probability", "threshold", "reject", "statistical test"],
+      "topic": "Statistics"
+    }
+  ],
+  "devops": [
+    {
+      "id": 1,
+      "question": "What is CI/CD and why is it important?",
+      "keywords": ["ci", "cd", "continuous integration", "continuous deployment", "automation", "pipeline", "testing", "build"],
+      "topic": "CI/CD"
+    },
+    {
+      "id": 2,
+      "question": "Explain what Docker is and how containers work.",
+      "keywords": ["docker", "container", "image", "isolation", "lightweight", "virtualization", "dockerfile", "port", "layer"],
+      "topic": "Containers"
+    },
+    {
+      "id": 3,
+      "question": "What is Infrastructure as Code (IaC)?",
+      "keywords": ["infrastructure", "code", "terraform", "ansible", "automation", "provisioning", "configuration", "reproducible"],
+      "topic": "IaC"
+    },
+    {
+      "id": 4,
+      "question": "Explain the difference between horizontal and vertical scaling.",
+      "keywords": ["horizontal", "vertical", "scaling", "scale out", "scale up", "instances", "resources", "load balancer"],
+      "topic": "Scaling"
+    },
+    {
+      "id": 5,
+      "question": "What is Kubernetes and what problem does it solve?",
+      "keywords": ["kubernetes", "orchestration", "containers", "pods", "clusters", "scaling", "deployment", "management"],
+      "topic": "Orchestration"
+    },
+    {
+      "id": 6,
+      "question": "What is a load balancer and how does it work?",
+      "keywords": ["load balancer", "distribute", "traffic", "servers", "availability", "round robin", "health check", "reverse proxy"],
+      "topic": "Networking"
+    },
+    {
+      "id": 7,
+      "question": "Explain the concept of monitoring and logging in production.",
+      "keywords": ["monitoring", "logging", "metrics", "alerts", "observability", "prometheus", "grafana", "elk", "errors"],
+      "topic": "Monitoring"
+    },
+    {
+      "id": 8,
+      "question": "What is the difference between a VM and a container?",
+      "keywords": ["vm", "virtual machine", "container", "hypervisor", "os", "lightweight", "isolation", "overhead"],
+      "topic": "Virtualization"
+    },
+    {
+      "id": 9,
+      "question": "What are environment variables and how are they managed in DevOps?",
+      "keywords": ["environment", "variables", "secrets", "vault", "config", "deployment", "twelve-factor", "secure"],
+      "topic": "Configuration"
+    },
+    {
+      "id": 10,
+      "question": "What is a reverse proxy and when would you use one?",
+      "keywords": ["reverse proxy", "nginx", "forward", "backend", "security", "ssl", "caching", "routing"],
+      "topic": "Networking"
+    },
+    {
+      "id": 11,
+      "question": "Explain blue-green deployment strategy.",
+      "keywords": ["blue-green", "deployment", "zero downtime", "rollback", "switch", "production", "staging", "strategy"],
+      "topic": "Deployment"
+    },
+    {
+      "id": 12,
+      "question": "What is Git branching strategy? Explain GitFlow.",
+      "keywords": ["git", "branch", "gitflow", "main", "develop", "feature", "release", "hotfix", "merge"],
+      "topic": "Version Control"
+    },
+    {
+      "id": 13,
+      "question": "What is DNS and how does it work?",
+      "keywords": ["dns", "domain", "name server", "ip address", "resolution", "record", "A record", "CNAME"],
+      "topic": "Networking"
+    },
+    {
+      "id": 14,
+      "question": "What is a firewall and how does it protect systems?",
+      "keywords": ["firewall", "security", "rules", "inbound", "outbound", "port", "traffic", "filter", "network"],
+      "topic": "Security"
+    },
+    {
+      "id": 15,
+      "question": "Explain the concept of immutable infrastructure.",
+      "keywords": ["immutable", "infrastructure", "replace", "rebuild", "consistent", "automation", "image", "deploy"],
+      "topic": "IaC"
+    }
+  ],
+  "uiux": [
+    {
+      "id": 1,
+      "question": "What is the difference between UI and UX design?",
+      "keywords": ["ui", "ux", "user interface", "user experience", "visual", "interaction", "usability", "design"],
+      "topic": "Fundamentals"
+    },
+    {
+      "id": 2,
+      "question": "Explain the design thinking process.",
+      "keywords": ["design thinking", "empathize", "define", "ideate", "prototype", "test", "user-centered", "iterative"],
+      "topic": "Process"
+    },
+    {
+      "id": 3,
+      "question": "What is a wireframe and how is it different from a mockup?",
+      "keywords": ["wireframe", "mockup", "low-fidelity", "high-fidelity", "layout", "structure", "visual", "prototype"],
+      "topic": "Design Process"
+    },
+    {
+      "id": 4,
+      "question": "What are the principles of good typography in UI design?",
+      "keywords": ["typography", "hierarchy", "readability", "font", "size", "weight", "spacing", "contrast", "line height"],
+      "topic": "Visual Design"
+    },
+    {
+      "id": 5,
+      "question": "Explain color theory basics for UI design.",
+      "keywords": ["color", "theory", "palette", "contrast", "complementary", "harmony", "accessibility", "brand", "mood"],
+      "topic": "Visual Design"
+    },
+    {
+      "id": 6,
+      "question": "What is accessibility (a11y) in web design?",
+      "keywords": ["accessibility", "a11y", "wcag", "screen reader", "alt text", "contrast", "keyboard", "aria", "inclusive"],
+      "topic": "Accessibility"
+    },
+    {
+      "id": 7,
+      "question": "What is a design system and why is it useful?",
+      "keywords": ["design system", "components", "consistency", "tokens", "reusable", "guidelines", "style guide", "scalable"],
+      "topic": "Design Systems"
+    },
+    {
+      "id": 8,
+      "question": "Explain the concept of user personas.",
+      "keywords": ["persona", "user", "research", "demographics", "goals", "behaviors", "needs", "fictional", "target"],
+      "topic": "UX Research"
+    },
+    {
+      "id": 9,
+      "question": "What is usability testing and how do you conduct it?",
+      "keywords": ["usability", "testing", "user", "tasks", "observe", "feedback", "iterate", "think aloud", "scenarios"],
+      "topic": "UX Research"
+    },
+    {
+      "id": 10,
+      "question": "What is responsive design and why is it critical?",
+      "keywords": ["responsive", "mobile", "breakpoints", "fluid", "adaptive", "viewport", "media queries", "flexible"],
+      "topic": "Responsive"
+    },
+    {
+      "id": 11,
+      "question": "Explain Hick's Law in UX design.",
+      "keywords": ["hicks law", "choices", "decision", "time", "complexity", "simplify", "options", "cognitive load"],
+      "topic": "UX Principles"
+    },
+    {
+      "id": 12,
+      "question": "What is Fitts's Law and how does it apply to UI?",
+      "keywords": ["fitts law", "target", "size", "distance", "click", "button", "touch", "interaction", "ease"],
+      "topic": "UX Principles"
+    },
+    {
+      "id": 13,
+      "question": "What is information architecture?",
+      "keywords": ["information architecture", "structure", "navigation", "hierarchy", "content", "organization", "sitemap", "findability"],
+      "topic": "IA"
+    },
+    {
+      "id": 14,
+      "question": "Explain the concept of micro-interactions.",
+      "keywords": ["micro-interactions", "feedback", "animation", "transition", "trigger", "user engagement", "delight", "subtle"],
+      "topic": "Interaction Design"
+    },
+    {
+      "id": 15,
+      "question": "What tools do you use for UI/UX design and why?",
+      "keywords": ["figma", "sketch", "adobe xd", "prototype", "collaboration", "design tool", "wireframe", "handoff"],
+      "topic": "Tools"
+    }
+  ]
+}
